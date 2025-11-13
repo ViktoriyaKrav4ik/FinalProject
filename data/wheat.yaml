@@ -1,0 +1,7 @@
+path: data
+
+train: images/train
+val: images/train   # тимчасово використовуємо той самий набір — YOLO сам зробить split
+
+names:
+  0: wheat_head
